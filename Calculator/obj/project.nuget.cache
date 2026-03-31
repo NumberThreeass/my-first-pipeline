@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "dgSpecHash": "GkqZ6CS/OEI=",
+  "success": true,
+  "projectFilePath": "D:\\aprog\\MyFirstPipeline\\Calculator\\Calculator.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\amirh\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.25\\microsoft.netcore.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\amirh\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.25\\microsoft.windowsdesktop.app.ref.8.0.25.nupkg.sha512",
+    "C:\\Users\\amirh\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.25\\microsoft.aspnetcore.app.ref.8.0.25.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Произошла ошибка при получении данных уязвимости пакета: Этот хост неизвестен. (api.nuget.org:443)",
+      "projectPath": "D:\\aprog\\MyFirstPipeline\\Calculator\\Calculator.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\aprog\\MyFirstPipeline\\Calculator\\Calculator.csproj",
+      "targetGraphs": []
+    }
+  ]
+}

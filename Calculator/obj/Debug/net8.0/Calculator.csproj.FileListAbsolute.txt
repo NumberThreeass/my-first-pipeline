@@ -1,0 +1,11 @@
+D:\aprog\MyFirstPipeline\Calculator\bin\Debug\net8.0\Calculator.deps.json
+D:\aprog\MyFirstPipeline\Calculator\bin\Debug\net8.0\Calculator.dll
+D:\aprog\MyFirstPipeline\Calculator\bin\Debug\net8.0\Calculator.pdb
+D:\aprog\MyFirstPipeline\Calculator\obj\Debug\net8.0\Calculator.GeneratedMSBuildEditorConfig.editorconfig
+D:\aprog\MyFirstPipeline\Calculator\obj\Debug\net8.0\Calculator.AssemblyInfoInputs.cache
+D:\aprog\MyFirstPipeline\Calculator\obj\Debug\net8.0\Calculator.AssemblyInfo.cs
+D:\aprog\MyFirstPipeline\Calculator\obj\Debug\net8.0\Calculator.csproj.CoreCompileInputs.cache
+D:\aprog\MyFirstPipeline\Calculator\obj\Debug\net8.0\Calculator.dll
+D:\aprog\MyFirstPipeline\Calculator\obj\Debug\net8.0\refint\Calculator.dll
+D:\aprog\MyFirstPipeline\Calculator\obj\Debug\net8.0\Calculator.pdb
+D:\aprog\MyFirstPipeline\Calculator\obj\Debug\net8.0\ref\Calculator.dll
